@@ -47,7 +47,10 @@ def get_key(name):
 
 
 def ask_json(provider, system_prompt, user_prompt):
-    """Send one request and return (parsed JSON dict, raw text)."""
+    """Send one request and return (parsed JSON dict, raw text, cut_off).
+
+    cut_off is True when the model hit the length limit before finishing.
+    """
     cfg = PROVIDERS[provider]
     key = get_key(cfg["key_name"])
     if not key:
@@ -56,14 +59,15 @@ def ask_json(provider, system_prompt, user_prompt):
     response = client.chat.completions.create(
         model=cfg["model"],
         temperature=0,  # as repeatable as possible
-        max_tokens=2000,
+        max_tokens=6000,  # long articles with many edits need room
         messages=[
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_prompt},
         ],
     )
     raw = response.choices[0].message.content or ""
-    return parse_json(raw), raw
+    cut_off = response.choices[0].finish_reason == "length"
+    return parse_json(raw), raw, cut_off
 
 
 def parse_json(text):

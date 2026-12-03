@@ -4,7 +4,7 @@
 
 Reg-Change Radar compares two issues of the FIA 2026 Formula 1 Financial Regulations (Section D, F1 Teams). It lists every article that changed, and an AI model drafts a short change brief for each one with a citation and a suggested owner. A person then approves, edits or rejects each brief. The tool never sends anything on its own.
 
-I built it as the final project for BUAN 415, Introduction to Generative AI, at Lehigh University (Fall 2026). The use case is the finance and compliance team of an F1 team: Section D had eight issues between October 2024 and October 2026, and someone has to read each one, find what changed and tell the right department.
+I built it as the final project for BUAN 415, Introduction to Generative AI, at Lehigh University (Fall 2026). The use case is the finance and compliance team of an F1 team: Section D had 8 issues between October 2024 and October 2026, and someone has to read each one, find what changed and tell the right department.
 
 Live demo: (Streamlit link added after deployment)
 
@@ -15,7 +15,7 @@ Live demo: (Streamlit link added after deployment)
 3. `brief.py` sends each changed article (old text, new text, word changes) to the model with the prompt in `prompts/brief_prompt.txt`. The model returns JSON. The code then checks that every quote appears word for word in the FIA text and flags any quote that does not.
 4. `app.py` is the Streamlit app for review. The reviewer downloads the approved briefs as a Markdown file.
 
-Models: the demo briefs in `out/` are made with Claude Sonnet 5.5 through OpenRouter (first run pending). The password-protected live button in the deployed app uses Google's free Gemini tier instead, so visitors can't spend paid credits. Google's terms say free-tier prompts may be used to improve its products and may be read by human reviewers, which is fine for public FIA text and not acceptable for a team's own cost data.
+Models: the demo briefs in `out/` are made with Claude Sonnet 5.5 through OpenRouter (first run 3 Dec 2026). The password-protected live button in the deployed app uses Google's free Gemini tier instead, so visitors can't spend paid credits. Google's terms say free-tier prompts may be used to improve its products and may be read by human reviewers, which is fine for public FIA text and not acceptable for a team's own cost data.
 
 ## What the diff found
 

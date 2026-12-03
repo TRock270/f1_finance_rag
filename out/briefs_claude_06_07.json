@@ -1,0 +1,525 @@
+[
+ {
+  "article": "D2.1.1",
+  "headline": "Item h cross-reference changed from Article A5.8.2 to A5.7.2",
+  "summary": "In D2.1.1, the placeholder for item h now points to Article A5.7.2 in Issue 07, where Issue 06 pointed to A5.8.2. This looks like a cross-reference update only, and the obligation wording in items a to c is unchanged. The lead in text of D2.1.1 still refers to Articles A5.1.1 and A5.8, so it is worth checking that this is consistent with the new A5.7.2 reference.",
+  "change_type": "renumbering / cross-reference",
+  "changes": [
+   {
+    "old_quote": "h. [Replaced by Article A5.8.2]",
+    "new_quote": "h. [Replaced by Article A5.7.2]",
+    "meaning": "The pointer for the replaced item h now directs readers to A5.7.2 instead of A5.8.2."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Legal & Compliance",
+  "owner_reason": "This is a cross-reference in the team's general compliance obligations, and someone needs to confirm the target article A5.7.2.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "Only Article D2.1.1 was provided, so I cannot confirm what A5.7.2 or A5.8.2 contain or whether the reference now points to the right provision.",
+   "The lead in text still refers to 'Articles A5.1.1 and A5.8' and was not changed. Check whether A5.7.2 sits outside that reference or whether Article A5 was renumbered.",
+   "Item h is only a placeholder, so I cannot tell from this text whether the underlying obligation moved or changed. Compare A5.7 and A5.8 in Issues 06 and 07."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, D2.1.1 (PDF p. 6)",
+  "diff_status": "changed",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "D5.1.1",
+  "headline": "New excluded cost for business continuity and disaster recovery, up to US$1.5m",
+  "summary": "Issue 07 adds a new exclusion, item aa, for costs solely and exclusively relating to Business Continuity And Disaster Recovery, capped at US Dollars 1,500,000 and adjusted for Indexation. The team must prove this to the Cost Cap Administration's satisfaction. Item s now says \"Power Unit Manufacturer\" instead of \"Power Unit supplier\", and a stray space before a semicolon in item m was removed. If confirmed, the new exclusion could lower the costs counted towards the cost cap, so Finance should review it.",
+  "change_type": "substantive",
+  "changes": [
+   {
+    "old_quote": "",
+    "new_quote": "aa. all costs that the F1 Team can prove to the satisfaction of the Cost Cap Administration to be solely and exclusively in respect of Business Continuity And Disaster Recovery, up to a maximum of US Dollars 1,500,000, adjusted for Indexation.",
+    "meaning": "Adds a new capped exclusion from Relevant Costs for business continuity and disaster recovery costs, subject to proof to the Cost Cap Administration."
+   },
+   {
+    "old_quote": "Power Unit supplier",
+    "new_quote": "Power Unit Manufacturer",
+    "meaning": "Item s now refers to a Power Unit Manufacturer instead of a supplier, which may change which counterparties' alternative fuel and oil costs are covered."
+   },
+   {
+    "old_quote": "Regulations ;",
+    "new_quote": "Regulations;",
+    "meaning": "Removes a stray space before the semicolon at the end of item m, which looks purely editorial."
+   }
+  ],
+  "money_impact": "New exclusion of up to US Dollars 1,500,000, adjusted for Indexation, for costs solely and exclusively in respect of Business Continuity And Disaster Recovery. The text does not say whether the limit applies per Reporting Period.",
+  "owner": "Finance (cost cap reporting)",
+  "owner_reason": "The change adds a new capped exclusion from Relevant Costs, which affects cost cap calculations and reporting.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "Item aa is added after item z, but item y still ends \"; and\" and item z still ends with a full stop. The list punctuation looks unfinished, so please check the intended structure against the official document.",
+   "\"Business Continuity And Disaster Recovery\" is capitalised like a defined term, but no definition is given in the text provided. Please check whether Issue 07 defines it and what it covers.",
+   "Item aa says \"adjusted for Indexation\", while other capped items say \"adjusted (if applicable) for Indexation\". Please confirm whether the difference is intended.",
+   "The text does not say whether the US$1,500,000 cap applies per Full Year Reporting Period or in some other way.",
+   "The change from \"supplier\" to \"Manufacturer\" in item s may be a terminology alignment or a change in scope. I cannot tell from the text provided whether \"Power Unit Manufacturer\" is a defined term or how it differs from \"supplier\"."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, D5.1.1 (PDF p. 10)",
+  "diff_status": "changed",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "D6.1.1",
+  "headline": "New D6.1.1.q adds USD 3m Power Unit downward adjustments; minor edits",
+  "summary": "Issue 07 adds a new item q. that requires a downward adjustment to Relevant Costs of US Dollars 3,000,000 in aggregate across the 2026 and 2027 periods. The diff list shows a second USD 3,000,000 adjustment across 2027 and 2028. The team chooses the split between the two years and must declare it to the Cost Cap Administration by 30 November of the first year. The diff also shows two small edits: the words 'Financial Regulations' added in item c.ii and a spacing fix in item j. The text is partly cut off and contains drafting placeholders, so a person should check it against the source PDF.",
+  "change_type": "substantive",
+  "changes": [
+   {
+    "old_quote": "",
+    "new_quote": "The F1 Team must make a downward adjustment in the calculation of Relevant Costs, in respect of the Full Year Financial Regulations Reporting Period ending on 31 December 2026 and the Full Year Financial Regulations Reporting Period ending on 31 December 2027, equal to a total amount in aggregate across both Full Year Financial Regulations Reporting Periods of US Dollars 3,000,000.",
+    "meaning": "New item q.i requires a USD 3,000,000 aggregate downward adjustment to Relevant Costs across the 2026 and 2027 periods; the diff lists a matching 2027/2028 adjustment in q.iii."
+   },
+   {
+    "old_quote": "",
+    "new_quote": "This allocation must be declared by the F1 Team to the Cost Cap Administration, no later than 30 November 2026 and in line with the requirements set out by the Cost Cap Administration from time to time via a Determination.",
+    "meaning": "New item q.ii lets the team choose the split between the two periods but requires it to be declared by 30 November 2026; the diff lists a similar 30 November 2027 deadline for the 2027/2028 adjustment in q.iv."
+   },
+   {
+    "old_quote": "FIA-DOC-101 :",
+    "new_quote": "FIA-DOC-101:",
+    "meaning": "A stray space before the colon was removed in item j, which looks like an editorial fix with no change in meaning."
+   },
+   {
+    "old_quote": "",
+    "new_quote": "Financial Regulations",
+    "meaning": "The diff says these words were inserted before 'Reporting Period' in item c.ii, which looks like a defined-term clean-up, but the NEW excerpt does not show that passage."
+   }
+  ],
+  "money_impact": "New downward adjustments to Relevant Costs of US Dollars 3,000,000 in aggregate across the 2026 and 2027 Full Year periods. The diff list shows a further US Dollars 3,000,000 in aggregate across 2027 and 2028. Per the diff, a bracketed draft default of an equal 50:50 split (US Dollars 1,500,000 per period) applies if no allocation is declared on time. No change to the existing US Dollars 300,000 per Sprint adjustment is shown.",
+  "owner": "Finance (cost cap reporting)",
+  "owner_reason": "The change creates new adjustments to Relevant Costs in cost cap reporting, with allocation declarations due to the Cost Cap Administration.",
+  "confidence": "low",
+  "needs_human_check": [
+   "The NEW excerpt is cut off ('...Full Year Financial Regulations Reporting Period ending on 31 D'). Items q.iii and q.iv and the end of the q.ii Determination text appear only in the diff list, so confirm them against the full Issue 07 PDF.",
+   "Both excerpts have gaps ('[...]'), so they are not full article text. Other changes in the omitted parts may not appear in this brief. For example, the NEW excerpt includes D6.1.1.a and b text that is not in the OLD excerpt, which is probably just a gap in the excerpt.",
+   "The 'Financial Regulations' insertion in item c.ii is not visible in the NEW excerpt. The inserted words were quoted from elsewhere in NEW, so please verify in the source.",
+   "NEW q.ii contains a likely typo or broken spacing ('Financial Regu lations Reporting Period'). Check whether it is in the source or a PDF extraction artefact.",
+   "The bracketed '[content for inclusion in Determination: ...]' text, including 'Appendix [x]', looks like draft or placeholder wording. Confirm whether it is binding text and whether the default 50:50 split and the 'cannot subsequently be amended' wording are final.",
+   "The heading 'q. 2027 and 2028 Power Unit updates and integration with F1 Team’s chassis' suggests a Power Unit cost link, but the text does not say which costs are covered. Technical input may be needed to confirm scope."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, D6.1.1 (PDF p. 14)",
+  "diff_status": "changed",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "Def \"Activities To Enable The Supply Of Power Units\"",
+  "headline": "Item d: \"Power Unit supplier\" replaced with \"Power Unit Manufacturer\"",
+  "summary": "In Issue 07, item d of the definition now says F1 Car components are provided to a \"Power Unit Manufacturer\" instead of a \"Power Unit supplier\". The rest of the definition (items a to c and the rest of item d) is unchanged. It may be a terminology alignment, but if \"Power Unit Manufacturer\" is a defined term with a narrower or different scope than \"supplier\", it could change which recipients count for this activity. The text provided does not say whether that is the case.",
+  "change_type": "wording / editorial",
+  "changes": [
+   {
+    "old_quote": "provided to a Power Unit supplier for the Sole Purpose",
+    "new_quote": "provided to a Power Unit Manufacturer for the Sole Purpose",
+    "meaning": "The recipient of the F1 Car components in item d is now described by the capitalised term \"Power Unit Manufacturer\" instead of the lower-case \"supplier\"."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Legal & Compliance",
+  "owner_reason": "The change concerns defined terminology and whether the two terms have the same scope, which is an interpretation question for Legal & Compliance.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The definition of \"Power Unit Manufacturer\" is not in the text provided, so I cannot confirm whether it has the same scope as \"Power Unit supplier\". If it differs, this could be substantive rather than editorial.",
+   "I classed this as wording / editorial only because the surrounding text is unchanged and no amount or limit is mentioned. A human should confirm this.",
+   "Whether this affects how costs for Power Unit test components are treated under the cost cap cannot be determined from this article alone. Finance may want to review if the defined terms differ."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, Def \"Activities To Enable The Supply Of Power Units\" (PDF p. 41)",
+  "diff_status": "changed",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "Def \"Alternative Fuel and Oil\"",
+  "headline": "Definition now says Power Unit Manufacturer instead of Power Unit supplier",
+  "summary": "Between Issue 06 and Issue 07, the definition of \"Alternative Fuel and Oil\" changes the party that specifies the fuel and oil from the \"Power Unit supplier\" to the \"Power Unit Manufacturer\". Nothing else in the definition changed. It may be only a terminology alignment, but if \"Power Unit Manufacturer\" is a defined term that differs from \"supplier\", it could change who counts as the specifying party.",
+  "change_type": "wording / editorial",
+  "changes": [
+   {
+    "old_quote": "Power Unit supplier",
+    "new_quote": "Power Unit Manufacturer",
+    "meaning": "The party that specifies the fuel and oil supplier is now called the Power Unit Manufacturer rather than the Power Unit supplier."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Legal & Compliance",
+  "owner_reason": "This is a defined-term wording change, so someone needs to confirm whether the scope of the definition has changed.",
+  "confidence": "low",
+  "needs_human_check": [
+   "The text given does not show whether \"Power Unit Manufacturer\" is a defined term or how it differs from \"Power Unit supplier\", so I cannot tell whether this is editorial or substantive.",
+   "The new text still uses \"supplier\" and \"supplied\" elsewhere in the definition (\"a supplier other than the supplier\", \"that it supplied\"). Check that the mixed terminology is intended.",
+   "Check the \"Power Unit Manufacturer\" definition and the other Issue 07 articles that use \"Alternative Fuel and Oil\" for knock-on effects. I was only given this one article."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, Def \"Alternative Fuel and Oil\" (PDF p. 41)",
+  "diff_status": "changed",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "Def \"Connected Party\"",
+  "headline": "Connected Party definition: duplicate paragraph label \"c.\" corrected to \"d.\"",
+  "summary": "Between Issue 06 and Issue 07, the last limb of the \"Connected Party\" definition (companies, trusts, partnerships and similar bodies set up for the benefit of the Relevant Person or related persons) changed its label from \"c.\" to \"d.\". In Issue 06 two paragraphs were both labelled \"c.\", so this looks like a labelling fix. The diff shows no change to the wording, the 20% thresholds or the \"Consideration\" definition.",
+  "change_type": "renumbering / cross-reference",
+  "changes": [
+   {
+    "old_quote": "and c. any company, trust, partnership",
+    "new_quote": "and d. any company, trust, partnership",
+    "meaning": "The final limb of the definition is relabelled from \"c.\" to \"d.\", so it no longer shares a label with the preceding limb on bodies corporate."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Legal & Compliance",
+  "owner_reason": "This is a definition used for identifying related parties, and the change is only a labelling fix that needs a quick check for correct references.",
+  "confidence": "high",
+  "needs_human_check": [],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, Def \"Connected Party\" (PDF p. 43)",
+  "diff_status": "changed",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "Def \"F1 Activities Personnel\"",
+  "headline": "Definition of F1 Activities Personnel reworded to refer to Legal Group entities",
+  "summary": "In Issue 07, the definition no longer says individuals work \"on behalf of\" the F1 Team or another Legal Group member. It now says they are engaged \"by an entity in the Legal Group of the F1 Team\". This may change who counts as F1 Activities Personnel, depending on how engagement is tested. The practical effect is not clear from the text alone.",
+  "change_type": "substantive",
+  "changes": [
+   {
+    "old_quote": "on behalf of the F1 Team in question and/or on behalf of any other member of the F1 Team’s Legal Group,",
+    "new_quote": "by an entity in the Legal Group of the F1 Team ,",
+    "meaning": "The test moves from who the work is done on behalf of (the team or any other Legal Group member) to which entity engages the individual (any entity in the team's Legal Group)."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Legal & Compliance",
+  "owner_reason": "The change affects how the Legal Group is used to define who is covered, which needs a legal reading of scope.",
+  "confidence": "low",
+  "needs_human_check": [
+   "The new text has a space before the comma (\"F1 Team ,\"). This may be a typo or formatting artefact, so check it against the source PDF.",
+   "The diff output is split in an unusual way, so confirm the full sentence change against Issue 06 page 45 and Issue 07 page 46.",
+   "It is unclear whether \"engaged ... by an entity\" widens or narrows the group of people covered compared with \"on behalf of\". A human should judge the effect on who counts as F1 Activities Personnel.",
+   "The reference to \"the F1 Team in question\" has been removed, so check that the team the Legal Group relates to is still clear."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, Def \"F1 Activities Personnel\" (PDF p. 46)",
+  "diff_status": "changed",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "Def \"Power Unit Transaction\"",
+  "headline": "Power Unit Transaction counterparty changed from \"supplier\" to \"Manufacturer\"",
+  "summary": "Between Issue 06 and Issue 07, the definition of \"Power Unit Transaction\" changes the counterparty from a Power Unit \"supplier\" to a Power Unit \"Manufacturer\". The text we were given does not show whether \"Power Unit Manufacturer\" is a defined term or whether it covers the same parties as \"supplier\". If the scope differs, some transactions could move in or out of this category. This draft cannot confirm that.",
+  "change_type": "substantive",
+  "changes": [
+   {
+    "old_quote": "supplier.",
+    "new_quote": "Manufacturer .",
+    "meaning": "The counterparty in the definition changes from a Power Unit supplier to a Power Unit Manufacturer (now capitalised), and a stray space appears before the full stop."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Finance (cost cap reporting)",
+  "owner_reason": "The definition classifies transactions between a Reporting Group Entity and a Power Unit counterparty, which may affect how those transactions are categorised in reporting.",
+  "confidence": "low",
+  "needs_human_check": [
+   "Only this one definition was provided. It is unclear whether \"Power Unit Manufacturer\" is a defined term in Issue 07 or whether it means the same as \"Power Unit supplier\" in Issue 06.",
+   "The classification as substantive is provisional. If the two terms mean the same thing, this may be only wording / editorial.",
+   "The new text has a space before the full stop (\"Manufacturer .\"). This may be a formatting or extraction artefact in the PDF and should be checked against the source.",
+   "Check whether other articles still use \"Power Unit supplier\", which could leave the terminology inconsistent."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, Def \"Power Unit Transaction\" (PDF p. 55)",
+  "diff_status": "changed",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "Def \"Sustainability Initiative Costs\"",
+  "headline": "Vehicle cap in item d reworded; depreciation wording removed from item d",
+  "summary": "Between Issue 06 and Issue 07, only item d of this definition changed (road vehicles and refuelling infrastructure). The 50-vehicle maximum was previously counted \"in aggregate\" across reporting periods and is now worded as a maximum \"at any given point in time\". The new text also adds that the costs are \"included within the Total Costs of the Reporting Group\" and no longer lists depreciation, impairment loss and loss on disposal in item d. This could change how much vehicle and infrastructure spend counts under this definition, so Finance should review it. This is a draft for human review.",
+  "change_type": "substantive",
+  "changes": [
+   {
+    "old_quote": "",
+    "new_quote": "included within the Total Costs of the Reporting Group",
+    "meaning": "Item d now says the vehicle and infrastructure costs are those included within the Total Costs of the Reporting Group."
+   },
+   {
+    "old_quote": "in aggregate and across different Financial Regulations Reporting Periods",
+    "new_quote": "at any given point in time in the Financial Regulations Reporting Periods",
+    "meaning": "The cap of 50 vehicles moves from a cumulative total across different reporting periods to a maximum at any given point in time, which may change how vehicles are counted."
+   },
+   {
+    "old_quote": "premises, including depreciation, impairment loss, and loss on disposal;",
+    "new_quote": "premises ;",
+    "meaning": "The words covering depreciation, impairment loss and loss on disposal are removed from item d, though the same wording remains in items c and f."
+   }
+  ],
+  "money_impact": "No monetary amount is stated. The only limit is a count of 50 vehicles, now measured at any given point in time instead of in aggregate across reporting periods. The effect on the cost cap of dropping the depreciation, impairment and disposal wording from item d is not stated.",
+  "owner": "Finance (cost cap reporting)",
+  "owner_reason": "The change affects which vehicle and infrastructure costs, including depreciation-type items, count under this cost cap definition.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The text does not say whether depreciation, impairment loss and loss on disposal for item d are now covered elsewhere (for example via 'Total Costs of the Reporting Group') or are no longer covered.",
+   "The new wording 'at any given point in time in the Financial Regulations Reporting Periods' is ambiguous. Confirm how vehicles bought and disposed of in different periods are counted against the 50 limit.",
+   "A stray space before the semicolon in 'premises ;' may be a formatting artefact. Check the official PDF.",
+   "Only the text of this one article was reviewed. Defined terms such as 'Total Costs of the Reporting Group' may interact with other articles that were not provided."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, Def \"Sustainability Initiative Costs\" (PDF p. 59)",
+  "diff_status": "changed",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "From 2027 | D6.1",
+  "headline": "Adjustment item letter changed from q. to r. for Article F6 non-compliance",
+  "summary": "The only change is the list letter of the adjustment on non-compliance with Article F6 of the Operational Regulations, from \"q.\" in Issue 06 to \"r.\" in Issue 07. The adjustment wording itself (an upward adjustment to Relevant Costs of three times the Consideration for non-compliant Workforce) appears unchanged. It may matter only if internal documents or reporting templates cite this item by its letter.",
+  "change_type": "renumbering / cross-reference",
+  "changes": [
+   {
+    "old_quote": "q.",
+    "new_quote": "r.",
+    "meaning": "The list letter for the Article F6 non-compliance adjustment changed from q. to r., with no visible change to the rule text."
+   }
+  ],
+  "money_impact": "none stated (the text repeats an existing upward adjustment of \"three time the value of the total Consideration\" for non-compliant Workforce, but this is not changed by this edit)",
+  "owner": "Finance (cost cap reporting)",
+  "owner_reason": "D6.1 adjustments feed the Relevant Costs calculation in cost cap reporting, so references to item letters should be kept consistent.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The excerpt shows the letter change from q. to r., but a different letter may have been inserted or removed earlier in D6.1 (not visible in the text given). Please check the full D6.1 list in both issues to confirm why the letter shifted.",
+   "The text ends with a stray \"e. Inventories:\" that looks out of sequence with q./r. It may be an extraction artefact or a separate list item, so please check the source PDF pages (Issue 06 p.60, Issue 07 p.62).",
+   "The wording \"three time\" looks like a possible typo for \"three times\" and is the same in both issues. It is quoted as found and was not corrected.",
+   "Please check whether any internal documents or reporting templates refer to this item by its letter."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, From 2027 | D6.1 (PDF p. 62)",
+  "diff_status": "changed",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "From 2028 | D6.1",
+  "headline": "Adjustment item lettering changed from q. to r. in D6.1",
+  "summary": "The only change is that the non-compliance adjustment (Article F6 of the Operational Regulations) is now labelled \"r.\" instead of \"q.\" in D6.1. The rule text is otherwise identical, including the upward adjustment of six times the Consideration for non-compliant Workforce. This looks like a list re-lettering, probably because an item was added or moved earlier in the list, but that is not shown in the text provided.",
+  "change_type": "renumbering / cross-reference",
+  "changes": [
+   {
+    "old_quote": "q.",
+    "new_quote": "r.",
+    "meaning": "The list letter for the Article F6 non-compliance adjustment moved from q to r, with no change to the wording of the rule."
+   }
+  ],
+  "money_impact": "none stated (the existing adjustment of \"six time the value of the total Consideration\" appears in both versions and is unchanged)",
+  "owner": "Legal & Compliance",
+  "owner_reason": "This is a lettering change to a compliance adjustment clause, so it mainly affects internal cross-references and regulation tracking.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The cause of the re-lettering is not visible here; check whether a new item was inserted before this one in D6.1 (Issue 07) and whether any other items or cross-references were affected.",
+   "Check that internal documents or procedures citing this item as \"q.\" are updated to \"r.\".",
+   "The text says \"six time\" in both versions, which looks like a typo for \"six times\"; it is unchanged, but confirm the intended wording."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, From 2028 | D6.1 (PDF p. 64)",
+  "diff_status": "changed",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "Def \"Business Continuity And & Disaster Recovery\"",
+  "headline": "New definition of Business Continuity And & Disaster Recovery added in Issue 07",
+  "summary": "Issue 07 adds a new definition, \"Business Continuity And & Disaster Recovery\", which did not exist in Issue 06. It lists three categories of cost: costs tied to BCDR Infrastructure (depreciation, amortization, impairment, gain/loss on disposal, rental or leasing), cloud or colocation costs used solely for replicas of data and system configurations, and backup/replication/failover/monitoring software licenses and subscriptions. It may matter for how these costs are classified, but the text does not say how they are treated under the cost cap.",
+  "change_type": "new definition",
+  "changes": [
+   {
+    "old_quote": "",
+    "new_quote": "“Business Continuity And & Disaster Recovery” means: a. all amounts of depreciation, amortization, impairment loss and gain/loss on disposal , rental or leasing of BCDR Infrastructure;",
+    "meaning": "New limb (a) covers depreciation, amortization, impairment, disposal gains/losses and rental or leasing amounts for BCDR Infrastructure."
+   },
+   {
+    "old_quote": "",
+    "new_quote": "b. costs of cloud services or collocation used solely and exclusively for maintaining up-to-date and identical replicas of data and system configurations (backup, synchronous or asynchronous replication), excluding any active compute resources that are processing workloads, executing code, or otherwise in a live or production-equivalent state or any attempt to extract additional utility outside disaster recovery events following a Cyberattacks or Hazardous Event; and/or;",
+    "meaning": "New limb (b) covers cloud or colocation costs used only for replicas of data and configurations, and excludes active compute resources in a live or production-equivalent state and any attempt to extract additional utility outside disaster recovery events."
+   },
+   {
+    "old_quote": "",
+    "new_quote": "c. costs of backup software, data replication, failover orchestration and availability monitoring, limited to licenses and subscriptions strictly functional to the BCDR Infrastructure.",
+    "meaning": "New limb (c) covers backup, replication, failover and monitoring software costs, limited to licenses and subscriptions strictly functional to the BCDR Infrastructure."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Finance (cost cap reporting)",
+  "owner_reason": "The definition lists cost categories (depreciation, leasing, cloud and software subscriptions), so Finance should check how they are classified for cost cap reporting.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The defined term is written \"Business Continuity And & Disaster Recovery\" with both \"And\" and \"&\", which looks like a typo in the source; confirm the intended title.",
+   "The definition uses \"BCDR Infrastructure\", \"Cyberattacks\" and \"Hazardous Event\", but their definitions are not in the text provided, so the scope cannot be confirmed.",
+   "Wording looks unpolished: \"and/or;\" at the end of limb (b), a space before the comma in limb (a), \"collocation\" (possibly \"colocation\"), and \"Cyberattacks\" in the plural after \"a\". Confirm against the official PDF.",
+   "The text does not state whether these costs are included in or excluded from the cost cap, or how they are treated elsewhere in the regulations; this needs a read of the articles that use the term.",
+   "The old text is shown as 'did not exist' with PDF page None, so confirm the term was not previously defined under a different name or in another article."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, Def \"Business Continuity And & Disaster Recovery\" (PDF p. 42)",
+  "diff_status": "added",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "Def \"BCDR Infrastructure\"",
+  "headline": "New definition of \"BCDR Infrastructure\" added in Issue 07",
+  "summary": "Issue 07 adds a new definition of \"BCDR Infrastructure\". It covers hardware, software, network, cloud and compute/storage resources used only and exclusively to guarantee business continuity after a Cyberattack or Hazardous Event. It must not be usable for ordinary production workloads outside a recovery activity, and its total resource must not exceed 100% of the Primary Production System. The definition may matter for how continuity and recovery IT spend is treated, but the text given does not say how.",
+  "change_type": "new definition",
+  "changes": [
+   {
+    "old_quote": "",
+    "new_quote": "“BCDR Infrastructure” means any hardware, software, network component, cloud service, or associated compute and storage resource used only and exclusively for the purposes of guaranteeing the business continuity of the F1 Team’s operations following a Cyberattack or Hazardous Event.",
+    "meaning": "Defines BCDR Infrastructure as resources used solely for business continuity after a Cyberattack or Hazardous Event."
+   },
+   {
+    "old_quote": "",
+    "new_quote": "This infrastructure must not be accessible or usable for ordinary production workloads outside the activation of a recovery activity, and its total resource shall not exceed 100% of the Primary Production System.",
+    "meaning": "Bars use for ordinary production workloads outside recovery activation and caps total resource at 100% of the Primary Production System."
+   }
+  ],
+  "money_impact": "none stated (the only limit is a resource cap of 100% of the Primary Production System, not a monetary amount)",
+  "owner": "Operations & IT",
+  "owner_reason": "The definition covers IT infrastructure (hardware, software, network, cloud, compute and storage) and its separation from production systems.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The text given does not say where \"BCDR Infrastructure\" is used in the regulations (for example, cost cap exclusions or treatment of related costs). Finance should check the other articles that use this term in Issue 07 before assessing any cost cap effect.",
+   "\"Cyberattack\", \"Hazardous Event\", \"Primary Production System\" and \"F1 Team\" are used but not defined in the text provided. Their definitions should be checked.",
+   "\"Total resource\" is not defined, so how to measure the 100% limit against the Primary Production System is unclear.",
+   "The diff context is empty and the old issue had no page reference, so the placement of this definition in the document could not be checked."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, Def \"BCDR Infrastructure\" (PDF p. 42)",
+  "diff_status": "added",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "Def \"Cyberattack\"",
+  "headline": "New definition of \"Cyberattack\" added in Issue 07",
+  "summary": "Issue 07 adds a new definition of \"Cyberattack\" that did not exist in Issue 06. It covers malicious action by a third party that affects IT system performance for a prolonged period so that an F1 Team's normal business activity is degraded. The text given does not say where the term is used, so its effect on cost cap treatment cannot be confirmed from this extract.",
+  "change_type": "new definition",
+  "changes": [
+   {
+    "old_quote": "",
+    "new_quote": "“Cyberattack” means malicious action by a third party affecting the performance of IT systems for any prolonged period such that an F1 Team’s normal business activity is degraded",
+    "meaning": "A new defined term is introduced that sets what counts as a Cyberattack: third-party malicious action that degrades IT performance and normal business activity over a prolonged period."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Operations & IT",
+  "owner_reason": "The definition is about IT system disruption, so IT is best placed to judge what would meet it; Finance may need to be looped in if it links to cost cap provisions.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The text does not show which articles use the term \"Cyberattack\", so any link to cost cap treatment (for example adjustments or exclusions) cannot be confirmed from this extract.",
+   "\"Prolonged period\" and \"degraded\" are not quantified in the text; a human should check whether other articles or guidance give thresholds.",
+   "The diff context is empty (\"... | ...\"), so the surrounding definitions and placement in the article could not be reviewed."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, Def \"Cyberattack\" (PDF p. 45)",
+  "diff_status": "added",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "Def \"Hazardous Event\"",
+  "headline": "New definition of \"Hazardous Event\" added in Issue 07",
+  "summary": "Issue 07 adds a definition of \"Hazardous Event\" covering fire, explosion, storm, flood, earthquake or any other natural physical disaster that affects IT system performance for a prolonged period and degrades an F1 Team's normal business activity. The term did not exist in Issue 06. The text given does not say where the term is used, so its effect on the cost cap cannot be assessed from this extract alone.",
+  "change_type": "new definition",
+  "changes": [
+   {
+    "old_quote": "",
+    "new_quote": "“Hazardous Event” means fire, explosion, storm, flood, earthquake or any other natural physical disaster affecting the performance of IT systems for any prolonged period such that an F1 Team’s normal business activity is degraded.",
+    "meaning": "A new defined term is introduced for natural or physical disasters that degrade a team's IT systems and normal business activity for a prolonged period."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Finance (cost cap reporting)",
+  "owner_reason": "Defined terms in the Financial Regulations usually feed cost cap treatment, so Finance should check where the term is used, though the text given does not confirm this.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The definition on its own does not show which article uses \"Hazardous Event\" or what consequence follows, so the financial effect is unknown.",
+   "\"for any prolonged period\" is not quantified, so what counts as prolonged is unclear.",
+   "Check whether Legal & Compliance or Operations & IT should own this instead, depending on where the term is applied.",
+   "The diff gave no surrounding context, so check the definition's position in the Issue 07 definitions list."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, Def \"Hazardous Event\" (PDF p. 50)",
+  "diff_status": "added",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "Def \"Primary Production System\"",
+  "headline": "New definition of \"Primary Production System\" added in Issue 07",
+  "summary": "Issue 07 adds a new definition of \"Primary Production System\" as the set of IT systems, applications and infrastructures the F1 Team uses in the ordinary conduct of its operational activities. The list of examples (design, simulation, logistics planning, communications, race operations management) is non-exhaustive. The provided text does not show where the term is used, so its practical effect on the team (for example on IT scope or reporting) cannot be judged from this extract.",
+  "change_type": "new definition",
+  "changes": [
+   {
+    "old_quote": "",
+    "new_quote": "“Primary Production System” means the set of IT systems, applications and infrastructures used by the F1 Team in the ordinary conduct of its operational activities, including — without limitation — design, simulation, logistics planning, communications and race operations management.",
+    "meaning": "A new defined term is introduced covering the F1 Team's operational IT systems, applications and infrastructure, with a non-exhaustive list of example activities."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Operations & IT",
+  "owner_reason": "The definition describes the team's operational IT systems and infrastructure, so IT should assess what falls within its scope.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The text provided does not show which articles use \"Primary Production System\", so the practical or cost cap effect cannot be determined; check where the term is used in Issue 07.",
+   "\"including — without limitation —\" makes the scope open-ended; a human should confirm which of the team's systems are covered.",
+   "The old issue has no page number (PDF page None) because the definition did not exist in Issue 06; the diff context was also empty, so confirm there is no related change elsewhere (e.g. an existing definition it replaces)."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 07, Def \"Primary Production System\" (PDF p. 55)",
+  "diff_status": "added",
+  "old_issue": "06",
+  "new_issue": "07",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ }
+]

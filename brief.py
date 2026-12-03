@@ -18,6 +18,8 @@ from llm import PROVIDERS, ask_json
 
 OUT = Path("out")
 PROMPT = Path("prompts/brief_prompt.txt").read_text()
+OWNERS = ["Finance (cost cap reporting)", "Legal & Compliance", "Commercial",
+          "Operations & IT", "Technical (car / power unit)", "HR & People"]
 MAX_CHARS = 12000  # very long articles (like the D5.1.1 exclusions list) are cut around the changes
 
 
@@ -72,11 +74,17 @@ def make_briefs(old_issue, new_issue, provider="claude", progress=None):
     for n, item in enumerate(todo, start=1):
         if progress:
             progress(n, len(todo), item["article"])
-        brief, raw = ask_json(provider, PROMPT, build_user_prompt(item, old_issue, new_issue))
+        brief, raw, cut_off = ask_json(provider, PROMPT, build_user_prompt(item, old_issue, new_issue))
         if brief is None:
             brief = {"article": item["article"], "headline": "AI answer could not be read",
                      "summary": raw[:500], "changes": [], "confidence": "low",
-                     "needs_human_check": ["The model did not return valid JSON."]}
+                     "needs_human_check": ["The model's answer was cut off (too long)." if cut_off
+                                           else "The model did not return valid JSON."]}
+        # Use our own article id (the model sometimes drops prefixes like 'From 2027 | ').
+        brief["article"] = item["article"]
+        # Map the owner onto the fixed list, e.g. 'Finance' -> 'Finance (cost cap reporting)'.
+        owner = str(brief.get("owner") or "")
+        brief["owner"] = next((o for o in OWNERS if owner and o.lower().startswith(owner.split(" (")[0].lower())), owner or "unsure")
         brief["quote_check"] = check_quotes(brief, item)
         brief["citation"] = f"FIA 2026 F1 Regulations, Section D, Issue {new_issue}, {item['article']} (PDF p. {item['new_page'] or item['old_page']})"
         brief["diff_status"] = item["status"]
