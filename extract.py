@@ -44,12 +44,12 @@ def strike_bars(page):
 
 
 def is_struck(char, bars):
-    """True if a bar runs through the middle of this character (not under it)."""
+    """True if a bar runs through the middle of this character. Underlines (links) sit lower, at about 75% of the height, and are ignored."""
     x_mid = (char["x0"] + char["x1"]) / 2
     h = char["bottom"] - char["top"]
     for bar in bars:
         y_mid = (bar["top"] + bar["bottom"]) / 2
-        if bar["x0"] <= x_mid <= bar["x1"] and char["top"] + 0.3 * h < y_mid < char["bottom"] - 0.15 * h:
+        if bar["x0"] <= x_mid <= bar["x1"] and char["top"] + 0.2 * h < y_mid < char["top"] + 0.65 * h:
             return True
     return False
 

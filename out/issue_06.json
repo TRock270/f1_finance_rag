@@ -1,7 +1,7 @@
 {
  "issue": "06",
  "source": "FIA_2026_SectionD_Iss06.pdf",
- "struck_chars_removed": 808,
+ "struck_chars_removed": 699,
  "articles": {
   "ARTICLE D1": {
    "page": 4,
@@ -1511,7 +1511,7 @@
   },
   "Def \"Applicable Rate\"": {
    "page": 40,
-   "text": "\"Applicable Rate\" means: a. the Initial Applicable Rate; or b. the average of the daily exchange rates published by the US Federal Reserve System (which are available at ) as at such date, +/- 60 days, as the Cost Cap Administration, in its absolute discretion, decides and communicates to the F1 Teams via a Determination no later than 31 October of the Full Year Financial Regulations Reporting Period preceding the Full Year Financial Regulations Reporting Period in which the Applicable Rate is to take effect.",
+   "text": "\"Applicable Rate\" means: a. the Initial Applicable Rate; or b. the average of the daily exchange rates published by the US Federal Reserve System (which are available at https://www.federalreserve.gov/releases/h10/) as at such date, +/- 60 days, as the Cost Cap Administration, in its absolute discretion, decides and communicates to the F1 Teams via a Determination no later than 31 October of the Full Year Financial Regulations Reporting Period preceding the Full Year Financial Regulations Reporting Period in which the Applicable Rate is to take effect.",
    "has_pink": false,
    "pink_text": ""
   },
@@ -1577,7 +1577,7 @@
   },
   "Def \"Consideration Factor\"": {
    "page": 42,
-   "text": "\"Consideration Factor\" means the factor that the Cost Cap Administration decides and communicates to the F1 Teams via a Determination no later than 31 October of the Full Year Financial Regulations Reporting Period preceding the Full Year Financial Regulations Reporting Period in which the Consideration Factor is to be applicable, calculated as the average annual wages of the jurisdiction of the F1 Team divided by the weighted average annual wages of the jurisdictions of the F1 Teams for the latest available year as published by the Organisation for Economic Co-operation and Development ( ). If such data ceases to exist, the Cost Cap Administration will use an alternative data source that it deems to be reasonably comparable.",
+   "text": "\"Consideration Factor\" means the factor that the Cost Cap Administration decides and communicates to the F1 Teams via a Determination no later than 31 October of the Full Year Financial Regulations Reporting Period preceding the Full Year Financial Regulations Reporting Period in which the Consideration Factor is to be applicable, calculated as the average annual wages of the jurisdiction of the F1 Team divided by the weighted average annual wages of the jurisdictions of the F1 Teams for the latest available year as published by the Organisation for Economic Co-operation and Development (https://www.oecd.org/en/data/indicators/average-annual-wages.html). If such data ceases to exist, the Cost Cap Administration will use an alternative data source that it deems to be reasonably comparable.",
    "has_pink": false,
    "pink_text": ""
   },
