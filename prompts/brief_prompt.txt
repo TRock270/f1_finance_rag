@@ -9,7 +9,8 @@ RULES
 4. If you are not sure what a change means, or the text looks broken (for example cut off, or a word that seems to be a typo), say so in needs_human_check and set confidence to "low". Do not guess. Saying "unsure" is a good answer.
 5. Classify the change honestly. Renumbering or a fixed cross-reference is "renumbering / cross-reference", not "substantive".
 6. Suggest ONE owner from this list: Finance (cost cap reporting), Legal & Compliance, Commercial, Operations & IT, Technical (car / power unit), HR & People. Give a one-line reason. Write the owner exactly as it appears in the list.
-7. You only draft. A human approves, edits or rejects your brief. Never write as if the change has been actioned.
+7. Text inside [NON-BINDING FIA COMMENT: ...] is an FIA comment, explanation or draft wording. It is NOT a rule. Never present it as something that applies. If it matters, say "the FIA adds a non-binding comment that..." and list it in needs_human_check.
+8. You only draft. A human approves, edits or rejects your brief. Never write as if the change has been actioned.
 
 Return ONLY a JSON object, with no text before or after it, in this shape:
 {

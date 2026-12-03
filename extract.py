@@ -5,7 +5,8 @@ What it does, in plain words:
   2. Throws away characters that are crossed out (the FIA draws a thin line
      through deleted words). Without this step, deleted words would look
      like live rules.
-  3. Notes which lines are pink (the FIA's own "this changed" colour).
+  3. Notes which lines are pink (the FIA's own "this changed" colour) and wraps
+     green text (FIA comments that are not rules) in [NON-BINDING FIA COMMENT: ...].
   4. Splits the text into articles (D5.1.1, D6.1.1, ...) and definitions.
   5. Saves the result as out/issue_XX.json.
 
@@ -30,6 +31,51 @@ def is_pink(color):
         return False
     r, g, b = color
     return r > 0.9 and g < 0.3 and b > 0.9
+
+
+def is_green(color):
+    """The FIA's colour for comments that are not rules ("non-binding and non-regulatory")."""
+    if not color or len(color) != 3:
+        return False
+    r, g, b = color
+    return r < 0.1 and 0.55 < g < 0.8 and 0.2 < b < 0.45
+
+
+# Green text gets these markers, so the AI (which cannot see colours) knows it is not a rule.
+GREEN_START, GREEN_END = "[NON-BINDING FIA COMMENT: ", "]"
+
+
+def mark_green(line):
+    """Return the line's text with every run of green characters wrapped in markers.
+
+    pdfplumber's line text has extra spaces that are not in the character list,
+    so we walk through both side by side. A space takes the colour of the letter before it.
+    """
+    chars = line["chars"]
+    out, j, in_green = [], 0, False
+    for ch in line["text"]:
+        if j < len(chars) and ch == chars[j]["text"]:
+            green = is_green(chars[j].get("non_stroking_color"))
+            j += 1
+        else:
+            green = in_green
+        if green and not in_green:
+            out.append("\u27e6")  # temporary start marker
+        if in_green and not green:
+            out.append("\u27e7")  # temporary end marker
+        in_green = green
+        out.append(ch)
+    if in_green:
+        out.append("\u27e7")
+    return "".join(out).strip()
+
+
+def finish_markers(text):
+    """Join green runs that continue over a line break, then use readable markers."""
+    text = re.sub("\u27e7\\s*\u27e6", " ", text)
+    text = re.sub("\u27e6\\s+", "\u27e6", text)
+    text = re.sub("\\s+\u27e7", "\u27e7", text)
+    return text.replace("\u27e6", GREEN_START).replace("\u27e7", GREEN_END)
 
 
 def strike_bars(page):
@@ -68,10 +114,10 @@ def read_lines(pdf_path):
             struck_ids = {id(c) for c in struck}
             clean = body.filter(lambda o: o.get("object_type") != "char" or id(o) not in struck_ids)
             for line in clean.extract_text_lines(return_chars=True):
-                text = line["text"].strip()
+                text = mark_green(line)
                 if not started:
                     # Skip the cover page and the table of contents.
-                    started = text == "ARTICLE D1: GENERAL PRINCIPLES"
+                    started = line["text"].strip() == "ARTICLE D1: GENERAL PRINCIPLES"
                     if not started:
                         continue
                 pink = any(is_pink(c.get("non_stroking_color")) for c in line["chars"])
@@ -130,9 +176,9 @@ def split_articles(lines):
     for art_id, a in articles.items():
         result[art_id] = {
             "page": a["page"],
-            "text": " ".join(a["lines"]),
+            "text": finish_markers(" ".join(a["lines"])),
             "has_pink": bool(a["pink_lines"]),
-            "pink_text": " ".join(a["pink_lines"]),
+            "pink_text": finish_markers(" ".join(a["pink_lines"])),
         }
     return result
 

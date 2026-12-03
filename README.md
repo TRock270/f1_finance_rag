@@ -6,11 +6,11 @@ Reg-Change Radar compares two issues of the FIA 2026 Formula 1 Financial Regulat
 
 I built it as the final project for BUAN 415, Introduction to Generative AI, at Lehigh University (Fall 2026). The use case is the finance and compliance team of an F1 team: Section D had 8 issues between October 2024 and October 2026, and someone has to read each one, find what changed and tell the right department.
 
-Live demo: (Streamlit link added after deployment)
+Live demo: https://reg-change-radar.streamlit.app
 
 ## How it works
 
-1. `extract.py` reads each PDF character by character with pdfplumber. The FIA shows deleted words as text with a thin line drawn through it. In the text layer those words are still there, so a normal PDF reader (or a chatbot reading the raw PDF) sees "Power Unit Manufacturer supplier" where the rule now says "Power Unit Manufacturer". The script removes every character that has a strike line through its middle, then splits the text into articles and definitions.
+1. `extract.py` reads each PDF character by character with pdfplumber. The FIA shows deleted words as text with a thin line drawn through it. In the text layer those words are still there, so a normal PDF reader (or a chatbot reading the raw PDF) sees "Power Unit Manufacturer supplier" where the rule now says "Power Unit Manufacturer". The script removes every character that has a strike line through its middle, then splits the text into articles and definitions. Green text, which the FIA uses for comments that are not rules, is wrapped in `[NON-BINDING FIA COMMENT: ...]` because the model can't see colors.
 2. `diff.py` compares two issues article by article with Python's difflib. There is no AI in this step, so the list of changes is exact and repeatable.
 3. `brief.py` sends each changed article (old text, new text, word changes) to the model with the prompt in `prompts/brief_prompt.txt`. The model returns JSON. The code then checks that every quote appears word for word in the FIA text and flags any quote that does not.
 4. `app.py` is the Streamlit app for review. The reviewer downloads the approved briefs as a Markdown file.

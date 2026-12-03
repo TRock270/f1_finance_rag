@@ -1,24 +1,24 @@
 [
  {
   "article": "D2.1.1",
-  "headline": "Cross-reference changed from Article A5.8 to Article A5.7 in D2.1.1 lead-in",
-  "summary": "In the opening words of D2.1.1, the reference to the team's other obligations now points to Articles A5.1.1 and A5.7 instead of A5.1.1 and A5.8. The rest of the article, including sub-paragraphs a to j, is unchanged between Issue 07 and Issue 08. It may matter because the obligations the team must meet alongside D2.1.1 now point to a different article. The text provided does not show whether this is only a renumbering.",
+  "headline": "D2.1.1 cross-reference changed from Article A5.8 to A5.7 (Issue 08)",
+  "summary": "Between Issue 07 and Issue 08, the list of Article A5 obligations that each F1 Team must meet in addition to the Cost Cap changed from 'A5.1.1 and A5.8' to 'A5.1.1 and A5.7'. The rest of D2.1.1 appears identical, including items a to c and the FIA comments on d to j. The text alone does not show whether this fixes a reference or points to a different obligation, so someone should read A5.7 and A5.8 in Issue 08.",
   "change_type": "renumbering / cross-reference",
   "changes": [
    {
-    "old_quote": "Articles A5.1.1 and A5.8,",
-    "new_quote": "Articles A5.1.1 and A5.7,",
-    "meaning": "The second article cited as a source of additional team obligations changed from A5.8 to A5.7."
+    "old_quote": "A5.8,",
+    "new_quote": "A5.7,",
+    "meaning": "The reference to the additional A5 obligation changes from Article A5.8 to Article A5.7."
    }
   ],
   "money_impact": "none stated",
   "owner": "Legal & Compliance",
-  "owner_reason": "This is a change to which regulatory obligations are cross-referenced, so it needs checking against Article A5.",
+  "owner_reason": "This is a change to a regulatory cross-reference for team obligations, so it needs checking against Article A5 to confirm which obligations now apply.",
   "confidence": "medium",
   "needs_human_check": [
-   "Articles A5.7 and A5.8 are not included in the text provided, so I cannot confirm that this is only a renumbering and not a change in which obligations apply.",
-   "Compare Issue 07 and Issue 08 of Article A5 to confirm that A5.7 in Issue 08 is the article that A5.8 was in Issue 07.",
-   "Sub-paragraph h refers to 'Article A5.7.2' in both issues. Check that this is consistent with the new A5.7 reference."
+   "The text of A5.7 and A5.8 was not provided, so it is unclear whether this is only a corrected or renumbered reference or whether it changes which obligations apply to the team.",
+   "Items d to j are shown only as FIA non-binding comments (for example 'Replaced by Article A5.7.2'). They are not rules. The FIA adds non-binding comments saying these items were replaced by Article A5 provisions, and a person should confirm those A5 provisions actually cover them. These comments are the same in both issues.",
+   "The diff found only one word change. A human should confirm nothing else changed, such as formatting or list layout lost in the text extraction."
   ],
   "quote_check": [],
   "citation": "FIA 2026 F1 Regulations, Section D, Issue 08, D2.1.1 (PDF p. 6)",
@@ -30,24 +30,24 @@
  },
  {
   "article": "D3.1.1",
-  "headline": "Cross-reference in declaration changed from Article A5.8.2 to A5.7.2",
-  "summary": "In the declarations that must accompany Reporting Documentation, the article that the F1 Team confirms it has complied with changed from A5.8.2 (Issue 07) to A5.7.2 (Issue 08). The rest of the article appears unchanged. It may matter because Team Principal, CEO, CFO and Technical Director sign this confirmation, so it should be checked that the new reference points to the intended obligation.",
+  "headline": "Declaration cross-reference changed from Article A5.8.2 to A5.7.2",
+  "summary": "In Issue 08, the declaration that the F1 Team has complied with a requirement now points to Article A5.7.2 instead of A5.8.2. This looks like a corrected or updated cross-reference, and the rest of the article reads the same. The text provided does not show what either A5 article says, so it is unclear whether the change alters the substance of what must be declared.",
   "change_type": "renumbering / cross-reference",
   "changes": [
    {
-    "old_quote": "A5.8.2;",
-    "new_quote": "A5.7.2 ;",
-    "meaning": "The compliance confirmation in D3.1.1.a.ii now refers to Article A5.7.2 instead of A5.8.2 (the new text also has a space before the semicolon)."
+    "old_quote": "Article A5.8.2;",
+    "new_quote": "Article A5.7.2 ;",
+    "meaning": "The compliance declaration in D3.1.1.a.ii now refers to Article A5.7.2 instead of Article A5.8.2."
    }
   ],
   "money_impact": "none stated",
   "owner": "Legal & Compliance",
-  "owner_reason": "The change affects which article the signatories declare compliance with, and the correct cross-reference needs to be confirmed.",
+  "owner_reason": "The change affects a signed compliance declaration, and the cross-reference needs to be checked against Article A5.",
   "confidence": "medium",
   "needs_human_check": [
-   "Article A5.7.2 and A5.8.2 are not included in the text provided, so it cannot be confirmed whether this is only a renumbering in Section A or a change to which obligation is being declared.",
-   "Compare Article A5.7.2 in Issue 08 with Article A5.8.2 in Issue 07 to check the referenced requirement is the same.",
-   "The new text has a stray space before the semicolon (\"A5.7.2 ;\"), which looks like a typographical artefact, not a meaningful change."
+   "The text of Articles A5.7.2 and A5.8.2 was not provided, so it cannot be confirmed that the new reference points to the same requirement (pure renumbering) rather than a different one.",
+   "The new text has a stray space before the semicolon (\"A5.7.2 ;\"). This is probably only a formatting artefact, but it was left as it appears in the source.",
+   "Check whether Issue 08 renumbered Article A5 (for example, a section was removed or moved), which would explain the change."
   ],
   "quote_check": [],
   "citation": "FIA 2026 F1 Regulations, Section D, Issue 08, D3.1.1 (PDF p. 7)",
@@ -59,25 +59,25 @@
  },
  {
   "article": "From 2027 | D6.1",
-  "headline": "Sub-item label for F6 non-compliance adjustment changed from 'r.' to 'q.'",
-  "summary": "The only change found is that the lettering of the adjustment item on non-compliance with Article F6 of the Operational Regulations moved from \"r.\" in Issue 07 to \"q.\" in Issue 08. The wording of the adjustment itself (an upward adjustment of three times the total Consideration for non-compliant Workforce) is identical in both issues. This looks like a renumbering, but it may mean another item was removed or reordered nearby, which this excerpt does not show.",
+  "headline": "Adjustment item letter changed from 'r.' to 'q.' for Article F6 non-compliance",
+  "summary": "The only change found is that the lettered item for the Article F6 (Operational Regulations) non-compliance adjustment is relabelled from \"r.\" in Issue 07 to \"q.\" in Issue 08. The wording of the adjustment itself, including the upward adjustment of three times the Consideration, appears identical in both issues. This looks like a renumbering that may affect internal references to the item letter.",
   "change_type": "renumbering / cross-reference",
   "changes": [
    {
     "old_quote": "r.",
     "new_quote": "q.",
-    "meaning": "The item letter for the Article F6 non-compliance adjustment changed from r. to q., with no change to the rule text."
+    "meaning": "The item letter for the Article F6 non-compliance adjustment changes from r to q, with no change to the rule text shown."
    }
   ],
-  "money_impact": "none stated (the existing upward adjustment of \"three time the value of the total Consideration\" appears in both issues and is unchanged)",
-  "owner": "Finance (cost cap reporting)",
-  "owner_reason": "D6.1 sets Relevant Costs adjustments, so any internal references to this item letter in cost cap reporting may need checking.",
+  "money_impact": "none stated (the text only repeats the existing upward adjustment of 'three time the value of the total Consideration', which is unchanged)",
+  "owner": "Legal & Compliance",
+  "owner_reason": "A relabelled item in the Relevant Costs adjustments needs checking for internal references and for the Article F6 workforce compliance obligation, which this change does not alter.",
   "confidence": "medium",
   "needs_human_check": [
-   "Confirm that the letter change is only a re-lettering, and identify whether an item before it in D6.1 was removed or reordered, as the excerpt does not show the other items.",
-   "The excerpt ends with \"e. Inventories:\", which looks out of sequence after item q. and may be an extraction or layout artefact; check the full PDF page.",
-   "Check whether any other articles or internal templates cross-refer to this item by its old letter \"r.\"",
-   "The text contains \"three time\" (likely \"three times\") in both issues; this is unchanged but should not be treated as a change."
+   "The text provided is a flattened extract. The item letters are out of sequence (\"q.\" or \"r.\" followed by \"e. Inventories:\"), so the extract may be cut off or its order may be broken. Please check the original PDF page 62 in both issues.",
+   "The reason for the letter change is not given. It may be because another item was removed or reordered earlier in D6.1, which is not visible in this extract. Please check the full D6.1 list in Issue 08 for other changes.",
+   "Check whether any other article, internal procedure or reporting template refers to this item as \"r.\" and needs updating.",
+   "The phrase \"three time the value\" appears in both issues (singular 'time'). It looks like a possible typo but is unchanged, so no meaning has been assumed."
   ],
   "quote_check": [],
   "citation": "FIA 2026 F1 Regulations, Section D, Issue 08, From 2027 | D6.1 (PDF p. 62)",
@@ -90,23 +90,24 @@
  {
   "article": "From 2028 | D6.1",
   "headline": "Adjustment item letter changed from r. to q. in D6.1",
-  "summary": "The only change is the sub-item letter of the F6 non-compliance adjustment under D6.1, which moves from \"r.\" in Issue 07 to \"q.\" in Issue 08. The adjustment wording itself appears identical in both issues, including the upward adjustment of \"six time\" the total Consideration. This looks like relettering, probably because the list of adjustments changed elsewhere, but that cannot be confirmed from this article alone.",
+  "summary": "The only difference between Issue 07 and Issue 08 is that the sub-item label for the 'Non-compliance with Article F6 of Operational Regulations' adjustment changes from \"r.\" to \"q.\". The rule text itself, including the upward adjustment of six times the total Consideration for non-compliant Workforce, appears identical. This looks like a relettering, probably because another item in the D6.1 list was added or removed, but that is not visible in the text provided.",
   "change_type": "renumbering / cross-reference",
   "changes": [
    {
     "old_quote": "r.",
     "new_quote": "q.",
-    "meaning": "The sub-item letter for the Article F6 non-compliance adjustment changed from r. to q., with no change to the rule text shown."
+    "meaning": "The sub-item letter for the F6 non-compliance adjustment moves from r. to q.; the wording of the adjustment is otherwise unchanged."
    }
   ],
-  "money_impact": "none stated (the unchanged text still requires an upward adjustment to Relevant Costs equal to \"six time\" the total Consideration for non-compliant Workforce)",
+  "money_impact": "none stated (the existing adjustment of \"six time the value of the total Consideration\" for non-compliant Workforce appears unchanged)",
   "owner": "Finance (cost cap reporting)",
-  "owner_reason": "The item sits in the D6.1 cost cap Relevant Costs adjustments, so Finance should update any internal references to its letter.",
+  "owner_reason": "D6.1 sets Relevant Costs adjustments for cost cap reporting, so any internal references to the item letter should be checked.",
   "confidence": "medium",
   "needs_human_check": [
-   "The reason for the relettering (for example, an adjustment item removed or reordered elsewhere in D6.1) is not visible in the text provided; compare the full D6.1 list across Issue 07 and Issue 08.",
-   "Check whether any internal templates, reporting forms or cross-references cite this item as \"r.\" and need updating.",
-   "The text says \"six time\", which may be a typo for \"six times\". It is unchanged between issues, so it is not part of this change, but it is worth confirming against the official document."
+   "Only one article is shown, so the reason for the letter shift (an item added or removed earlier in the D6.1 list) cannot be confirmed from this text.",
+   "Check whether internal procedures, templates or other cross-references cite this adjustment as D6.1 r. and need updating to q.",
+   "The phrase \"six time the value\" appears in both issues, possibly missing an 's' (\"times\"). It is unchanged, but a human may want to confirm the wording.",
+   "The text is a flattened extract, so the layout and any other D6.1 items are not visible."
   ],
   "quote_check": [],
   "citation": "FIA 2026 F1 Regulations, Section D, Issue 08, From 2028 | D6.1 (PDF p. 64)",
