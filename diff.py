@@ -20,6 +20,13 @@ def load(issue):
     return json.loads((OUT / f"issue_{issue}.json").read_text())["articles"]
 
 
+def bare(text):
+    """Text without spaces and hyphen variants (- \u2010 \u2011), for spotting formatting-only differences."""
+    for ch in " -\u2010\u2011":
+        text = text.replace(ch, "")
+    return text
+
+
 def word_changes(old_text, new_text):
     """List the changed word groups inside one article, with a little context."""
     old_words, new_words = old_text.split(), new_text.split()
@@ -49,8 +56,10 @@ def compare(old_issue, new_issue):
             status = "added"
         elif " ".join(a["text"].split()) == " ".join(b["text"].split()):
             continue  # unchanged
-        elif a["text"].replace(" ", "") == b["text"].replace(" ", ""):
-            status = "spacing only"  # e.g. 'Regu lations' -> 'Regulations'
+        elif bare(a["text"]) == bare(b["text"]):
+            # Only spaces or hyphen characters differ, e.g. 'Regu lations' -> 'Regulations'.
+            # These are usually PDF reading quirks, not FIA edits.
+            status = "formatting only"
         else:
             status = "changed"
         results.append({

@@ -15,11 +15,11 @@ Live demo: (Streamlit link added after deployment)
 3. `brief.py` sends each changed article (old text, new text, word changes) to the model with the prompt in `prompts/brief_prompt.txt`. The model returns JSON. The code then checks that every quote appears word for word in the FIA text and flags any quote that does not.
 4. `app.py` is the Streamlit app for review. The reviewer downloads the approved briefs as a Markdown file.
 
-Models: the briefs in `out/` were made with Claude Sonnet 5.5 through OpenRouter. The password-protected live button in the deployed app uses Google's free Gemini tier instead, so visitors can't spend paid credits. Google's terms say free-tier prompts may be used to improve its products and may be read by human reviewers, which is fine for public FIA text and not acceptable for a team's own cost data.
+Models: the demo briefs in `out/` are made with Claude Sonnet 5.5 through OpenRouter (first run pending). The password-protected live button in the deployed app uses Google's free Gemini tier instead, so visitors can't spend paid credits. Google's terms say free-tier prompts may be used to improve its products and may be read by human reviewers, which is fine for public FIA text and not acceptable for a team's own cost data.
 
 ## What the diff found
 
-- Issue 06 to 07: 17 articles changed, including a new BCDR exclusion of up to USD 1.5m (D5.1.1.aa), a new USD 3m Power Unit adjustment (D6.1.1.q) and five new definitions.
+- Issue 06 to 07: 16 articles changed, including a new BCDR exclusion of up to USD 1.5m (D5.1.1.aa), a new USD 3m Power Unit adjustment (D6.1.1.q) and five new definitions.
 - Issue 07 to 08: mostly renumbered cross-references (A5.8 to A5.7).
 - Some real changes are not marked pink by the FIA. One example is the Appendix D2 item that Issue 07 relabels from q to r (marked) and Issue 08 changes back to q in black text.
 - The legend on Issue 08's cover still carries text from earlier issues (it says black text is unchanged from Iss 06 and gives the WMSC date of Issue 07).

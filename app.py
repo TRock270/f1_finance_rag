@@ -91,9 +91,9 @@ if not diff:
     st.stop()
 
 arts = diff["articles"]
-real = [a for a in arts if a["status"] != "spacing only"]
+real = [a for a in arts if a["status"] != "formatting only"]
 unmarked = [a for a in real if not a["fia_marked_pink"]]
-st.write(f"**{len(real)}** articles changed (plus {len(arts) - len(real)} spacing-only fixes). "
+st.write(f"**{len(real)}** articles changed (plus {len(arts) - len(real)} formatting-only fixes). "
          f"**{len(unmarked)}** of them are **not** marked in pink by the FIA.")
 
 tab_list, tab_text, tab_briefs, tab_export = st.tabs(["Change list", "Old vs new text", "AI briefs (review)", "Approved briefs"])

@@ -67,7 +67,7 @@ def check_quotes(brief, item):
 
 def make_briefs(old_issue, new_issue, provider="claude", progress=None):
     diff = json.loads((OUT / f"diff_{old_issue}_{new_issue}.json").read_text())
-    todo = [a for a in diff["articles"] if a["status"] != "spacing only"]
+    todo = [a for a in diff["articles"] if a["status"] != "formatting only"]
     briefs = []
     for n, item in enumerate(todo, start=1):
         if progress:
