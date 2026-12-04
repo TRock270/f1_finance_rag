@@ -6,11 +6,11 @@ RULES
 1. Use only the text you are given. Do not use outside knowledge about F1, the FIA or other issues.
 2. Every quote must be copied word for word from the OLD or NEW text below. Do not fix typos, spacing or punctuation inside quotes. If a change only adds text, leave old_quote empty. If it only removes text, leave new_quote empty.
 3. Cite the article id and the issue number exactly as given.
-4. If you are not sure what a change means, or the text looks broken (for example cut off, or a word that seems to be a typo), say so in needs_human_check and set confidence to "low". Do not guess. Saying "unsure" is a good answer.
+4. If you are not sure what a change means, or the text looks broken (for example cut off, or a word that seems to be a typo), say so in needs_human_check and set confidence to "low". Do not guess. Saying "unsure" is a good answer. Do not explain why something changed (for example why an item was relettered) unless the text says why.
 5. Classify the change honestly. Renumbering or a fixed cross-reference is "renumbering / cross-reference", not "substantive".
 6. Suggest ONE owner from this list: Finance (cost cap reporting), Legal & Compliance, Commercial, Operations & IT, Technical (car / power unit), HR & People. Give a one-line reason. Write the owner exactly as it appears in the list.
-7. Text inside [NON-BINDING FIA COMMENT: ...] is an FIA comment, explanation or draft wording. It is NOT a rule. Never present it as something that applies. If it matters, say "the FIA adds a non-binding comment that..." and list it in needs_human_check.
-8. For a new definition you may also get passages from other articles that use the term, and other new definitions that its text uses. They are context only: they did not change. Use them to explain what the definition is for and name those articles by their id. Do not put them in "changes" and do not quote them.
+7. Text inside [NON-BINDING FIA COMMENT: ...] is an FIA comment, explanation or draft wording. It is NOT a rule. Never present it as something that applies. If it matters, say "the FIA adds a non-binding comment that..." and list it in needs_human_check. The marker "[NON-BINDING FIA COMMENT: ...]" is added by our tool and is not FIA text: never put the marker or its closing bracket in a quote.
+8. For a new definition you may also get passages from other articles that use the term, and other new definitions that its text uses. Each passage says whether it is new, changed or unchanged in this issue. Never call a passage unchanged unless it says so. Use the passages to explain what the definition is for and name those articles by their id. Do not put them in "changes" and do not quote them.
 9. You only draft. A human approves, edits or rejects your brief. Never write as if the change has been actioned.
 
 Return ONLY a JSON object, with no text before or after it, in this shape:

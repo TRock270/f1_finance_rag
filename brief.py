@@ -36,6 +36,30 @@ def squash(text):
     return " ".join(text.split())
 
 
+MARKER = "[NON-BINDING FIA COMMENT: "
+
+
+def fia_only(text):
+    """Remove our own green-text marker, so quotes are checked against the FIA's words.
+
+    The marker is ours: "[NON-BINDING FIA COMMENT: " plus a closing "]". The
+    green text inside can have its own brackets, so we count them to find the
+    "]" that closes the marker.
+    """
+    out, i = [], 0
+    while True:
+        start = text.find(MARKER, i)
+        if start < 0:
+            return "".join(out) + text[i:]
+        out.append(text[i:start])
+        depth, j = 1, start + len(MARKER)
+        while j < len(text) and depth:
+            depth += {"[": 1, "]": -1}.get(text[j], 0)
+            j += 1
+        out.append(text[start + len(MARKER): j - 1 if depth == 0 else j])
+        i = j
+
+
 def window(text, changes, side):
     """Keep long articles short: send only the parts around each change."""
     if len(text) <= MAX_CHARS:
@@ -98,10 +122,18 @@ def new_terms_used(item, new_definitions, articles):
 
 
 def page_range(first, last):
+    if not first:
+        return "no page"
     return f"p. {first}" if not last or first == last else f"pp. {first}-{last}"
 
 
-def build_user_prompt(item, old_issue, new_issue, uses=(), terms=()):
+def build_user_prompt(item, old_issue, new_issue, uses=(), terms=(), status=None):
+    status = status or {}
+
+    def label(aid):
+        return {"added": f"new in Issue {new_issue}", "changed": f"changed in Issue {new_issue}",
+                "removed": "removed"}.get(status.get(aid), f"unchanged since Issue {old_issue}")
+
     edits = "\n".join(
         f"- {c['type']}: OLD \"{c['old']}\" -> NEW \"{c['new']}\" (context: ...{c['before']} | {c['after']}...)"
         for c in item["changes"]
@@ -109,14 +141,14 @@ def build_user_prompt(item, old_issue, new_issue, uses=(), terms=()):
     return (
         f"ARTICLE: {item['article']}\n"
         f"STATUS FOUND BY DIFF: {item['status']}\n\n"
-        f"OLD TEXT (Issue {old_issue}, PDF page {item['old_page']}):\n{window(item['old_text'], item['changes'], 'old') or '(article did not exist)'}\n\n"
-        f"NEW TEXT (Issue {new_issue}, PDF page {item['new_page']}):\n{window(item['new_text'], item['changes'], 'new') or '(article removed)'}\n\n"
+        f"OLD TEXT (Issue {old_issue}, PDF {page_range(item['old_page'], item.get('old_last_page'))}):\n{window(item['old_text'], item['changes'], 'old') or '(article did not exist)'}\n\n"
+        f"NEW TEXT (Issue {new_issue}, PDF {page_range(item['new_page'], item.get('new_last_page'))}):\n{window(item['new_text'], item['changes'], 'new') or '(article removed)'}\n\n"
         f"WORD CHANGES FOUND BY DIFF:\n{edits}\n"
-        + (f"\nWHERE ISSUE {new_issue} USES THIS DEFINED TERM (context only, not changes):\n"
-           + "\n".join(f"- {aid} (PDF {page_range(a['page'], a.get('last_page'))}), uses \"{name}\": {passage(a['text'], name)}" for aid, name, a in uses)
+        + (f"\nWHERE ISSUE {new_issue} USES THIS DEFINED TERM (context for this brief):\n"
+           + "\n".join(f"- {aid} ({label(aid)}; PDF {page_range(a['page'], a.get('last_page'))}), uses \"{name}\": {passage(a['text'], name)}" for aid, name, a in uses)
            + "\n" if uses else "")
-        + (f"\nOTHER NEW DEFINITIONS IN ISSUE {new_issue} THAT THIS TEXT USES (context only, not changes):\n"
-           + "\n".join(f"- {aid} (PDF p. {a['page']}): {a['text']}" for aid, _, a in terms)
+        + (f"\nOTHER NEW DEFINITIONS IN ISSUE {new_issue} THAT THIS TEXT USES (context for this brief):\n"
+           + "\n".join(f"- {aid} ({label(aid)}; PDF p. {a['page']}): {a['text']}" for aid, _, a in terms)
            + "\n" if terms else "")
     )
 
@@ -124,7 +156,7 @@ def build_user_prompt(item, old_issue, new_issue, uses=(), terms=()):
 def check_quotes(brief, item):
     """Every quote must be found word for word in the FIA text. Returns a list of problems."""
     problems = []
-    old, new = squash(item["old_text"]), squash(item["new_text"])
+    old, new = squash(fia_only(item["old_text"])), squash(fia_only(item["new_text"]))
     for c in brief.get("changes", []):
         if c.get("old_quote") and squash(c["old_quote"]) not in old:
             problems.append(f"Old quote not found in source: \"{c['old_quote'][:80]}\"")
@@ -143,6 +175,7 @@ def make_briefs(old_issue, new_issue, provider="claude", progress=None, only=Non
     """only: an optional set of article ids, to redo just those briefs."""
     diff = json.loads((OUT / f"diff_{old_issue}_{new_issue}.json").read_text())
     articles = json.loads((OUT / f"issue_{new_issue}.json").read_text())["articles"]
+    status = {a["article"]: a["status"] for a in diff["articles"]}
     new_definitions = [a["article"] for a in diff["articles"] if a["status"] == "added" and a["article"].startswith("Def ")]
     todo = [a for a in diff["articles"] if a["status"] != "formatting only" and (not only or a["article"] in only)]
     briefs = []
@@ -152,7 +185,7 @@ def make_briefs(old_issue, new_issue, provider="claude", progress=None, only=Non
         new_definition = item["status"] == "added" and item["article"].startswith("Def ")
         uses = where_used(item, articles) if new_definition else []
         terms = new_terms_used(item, new_definitions, articles) if new_definition else []
-        brief, raw, cut_off = ask_json(provider, PROMPT, build_user_prompt(item, old_issue, new_issue, uses, terms))
+        brief, raw, cut_off = ask_json(provider, PROMPT, build_user_prompt(item, old_issue, new_issue, uses, terms, status))
         if brief is None:
             brief = {"article": item["article"], "headline": "AI answer could not be read",
                      "summary": raw[:500], "changes": [], "confidence": "low",

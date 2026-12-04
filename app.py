@@ -15,7 +15,7 @@ from pathlib import Path
 
 import streamlit as st
 
-from brief import make_briefs, page_range, today
+from brief import OWNERS, make_briefs, page_range, today
 from llm import PROVIDERS
 
 OUT = Path(__file__).parent / "out"
@@ -137,11 +137,12 @@ with tab_briefs:
             for p in b.get("needs_human_check", []):
                 st.warning(p)
             choice = st.radio("Decision", ["Pending", "Approve", "Edit", "Reject"], key=f"d{i}{key}", horizontal=True)
-            text = b.get("summary", "")
+            text, owner = b.get("summary", ""), b.get("owner", "")
             if choice == "Edit":
                 text = st.text_area("Edited summary", text, key=f"t{i}{key}")
+                owner = st.selectbox("Owner", OWNERS, index=OWNERS.index(owner) if owner in OWNERS else 0, key=f"o{i}{key}")
             note = st.text_input("Reviewer note (optional)", key=f"n{i}{key}")
-            decisions[b.get("article")] = {"decision": choice, "summary": text, "note": note, "brief": b}
+            decisions[b.get("article")] = {"decision": choice, "summary": text, "owner": owner, "note": note, "brief": b}
 
 with tab_export:
     done = {k: v for k, v in st.session_state.get(f"decisions_{old_issue}_{new_issue}", {}).items() if v["decision"] in ("Approve", "Edit")}
@@ -152,7 +153,7 @@ with tab_export:
     for art, v in done.items():
         b = v["brief"]
         lines += [f"## {art}: {b.get('headline', '')}", v["summary"], "",
-                  f"- Owner: {b.get('owner', '?')}", f"- Citation: {b.get('citation', '')}",
+                  f"- Owner: {v.get('owner') or b.get('owner', '?')}", f"- Citation: {b.get('citation', '')}",
                   f"- Decision: {v['decision']}" + (f" ({v['note']})" if v["note"] else ""), f"- Drafted by: {b.get('model', '')}", ""]
     if rejected:
         lines += ["## Rejected", ", ".join(rejected)]

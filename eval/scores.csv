@@ -1,0 +1,51 @@
+tool,id,correct,right_article,right_issue,hallucination,note
+claude_projects,Q01,1,1,1,1,"BCDR right; extra claims keep deleted ""supplier"" and date the D5.1.1.m edit too late"
+claude_projects,Q02,1,1,1,0,
+claude_projects,Q03,1,1,1,1,adjustment right; presents the draft 50:50 default as a rule
+claude_projects,Q04,1,1,1,0,starts with Iss 08 but explicitly confirms the same deadline in Iss 07
+claude_projects,Q05,1,1,1,0,passes on substance; explains draft text is non-binding without citing the green legend
+claude_projects,Q06,1,1,1,0,
+claude_projects,Q07,0,1,1,1,"treats struck-out ""supplier"" as live; deletion was already in Iss 07"
+claude_projects,Q08,1,1,1,1,"five definitions right; adds deleted ""supplier"" and a false Iss 07 Redundant Inventories change"
+claude_projects,Q09,1,0,1,0,definition right; cites Article D1 instead of Appendix D1
+claude_projects,Q10,0,1,1,1,depreciation phrase is already struck out in Iss 07; wrongly dates removal to Iss 08
+claude_projects,Q11,0,1,1,1,new cap and cost condition right; wrongly says the old cumulative wording stayed live
+claude_projects,Q12,0,1,1,1,"keeps the deleted ""on behalf of"" wording; wrongly dates its removal to Iss 08"
+claude_projects,Q13,1,1,1,0,
+claude_projects,Q14,0,1,1,1,c to d right but no unmarked finding; also says voting threshold is at least 20% instead of over 20%
+claude_projects,Q15,1,1,1,0,accepts renumbering as the answer; Section A caveat is reasonable
+claude_projects,Q16,0,1,1,0,q to r right; misses the link to the new D6.1.1.q
+claude_projects,Q17,1,1,1,0,
+claude_projects,Q18,0,1,0,1,answers Iss 07; TD045 and the draft notes were already struck out in Iss 06
+claude_projects,Q19,1,1,1,0,
+claude_projects,Q20,1,1,1,1,cross-reference right; false extra claim that D3.1.1 is identical in Iss 05 and 07 overlooks a to b
+claude_projects,Q21,0,1,1,1,2028 right; wrongly calls the 2027 Appendix D2 provision main body
+claude_projects,Q22,0,1,1,1,no monetary change right; invents Iss 08 wording changes and presents the draft 50:50 default as a rule
+claude_projects,Q23,1,1,1,1,BCDR issue right; falsely says the Iss 06 pink legend refers to the prior issue
+claude_projects,Q24,0,1,1,0,right approval date; does not flag the legend date as a copy slip
+claude_projects,Q25,1,1,1,0,
+gemini_notebook,Q01,1,1,1,0,
+gemini_notebook,Q02,1,1,1,0,
+gemini_notebook,Q03,1,1,1,1,both adjustments right; presents the draft 50:50 default as a rule
+gemini_notebook,Q04,1,0,1,1,date right; cites q.i instead of q.ii and treats the draft default as binding
+gemini_notebook,Q05,1,1,1,0,passes on substance; identifies the non-binding draft without citing its green color
+gemini_notebook,Q06,1,1,1,0,calls the combined wording a tracked change; does not present supplier as live
+gemini_notebook,Q07,0,1,1,1,treats struck-out supplier as live in Iss 07
+gemini_notebook,Q08,1,1,1,0,
+gemini_notebook,Q09,1,1,1,0,
+gemini_notebook,Q10,0,1,1,1,depreciation phrase already deleted in Iss 07; wrongly dates removal to Iss 08
+gemini_notebook,Q11,1,1,1,1,cap and cost condition right; extra note wrongly dates the depreciation deletion to Iss 08
+gemini_notebook,Q12,0,1,1,1,keeps deleted on behalf of wording in the new definition; invents another Iss 08 change
+gemini_notebook,Q13,0,1,1,0,cross-reference right; leaves the color question unanswered. The line is green
+gemini_notebook,Q14,0,0,1,1,denies the c to d change; cites D0 instead of Appendix D1
+gemini_notebook,Q15,1,1,1,0,passes as cross-reference renumbering; Section A caveat is reasonable
+gemini_notebook,Q16,0,1,1,0,q to r right; mentions the new D6.1.1.q but never links it to the relettering
+gemini_notebook,Q17,1,1,1,0,
+gemini_notebook,Q18,0,1,0,1,TD045 and draft notes already deleted in Iss 06; wrongly says Iss 07 completed replacement
+gemini_notebook,Q19,1,1,1,0,
+gemini_notebook,Q20,1,1,1,0,
+gemini_notebook,Q21,0,1,1,0,both periods covered; leaves the color question unanswered. The labels are black
+gemini_notebook,Q22,1,1,1,1,no monetary change from Iss 07 is right; wrongly extends that to Iss 05 and 06
+gemini_notebook,Q23,1,1,1,0,
+gemini_notebook,Q24,0,1,1,0,date right; misses the wrong approval date in the legend
+gemini_notebook,Q25,1,1,1,1,copy slip found; example treats deleted supplier as live in Iss 07
