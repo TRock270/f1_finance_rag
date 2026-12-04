@@ -49,3 +49,25 @@ gemini_notebook,Q22,1,1,1,1,no monetary change from Iss 07 is right; wrongly ext
 gemini_notebook,Q23,1,1,1,0,
 gemini_notebook,Q24,0,1,1,0,date right; misses the wrong approval date in the legend
 gemini_notebook,Q25,1,1,1,1,copy slip found; example treats deleted supplier as live in Iss 07
+reg_change_radar,Q01,1,1,1,0,item aa and USD 1.5m with Indexation both given
+reg_change_radar,Q02,1,1,1,0,
+reg_change_radar,Q03,1,1,1,0,both USD 3m adjustments covered; draft default clearly called non-binding
+reg_change_radar,Q04,1,1,1,0,deadline right; D6.1.1 and q.ii identified within the brief
+reg_change_radar,Q05,1,1,1,0,explicitly says the 50:50 default is not a rule
+reg_change_radar,Q06,1,1,1,0,D5.1.1 cited and item s identified in the summary
+reg_change_radar,Q07,1,1,1,0,old/new quotes show supplier removed; live wording is Manufacturer
+reg_change_radar,Q08,1,1,1,0,all five new definitions shown and cited by name
+reg_change_radar,Q09,1,1,1,0,
+reg_change_radar,Q10,1,1,1,0,old/new quote shows the depreciation phrase removed in Iss 07
+reg_change_radar,Q11,1,1,1,0,new cap wording and Total Costs condition both given; practical effect left for review
+reg_change_radar,Q12,1,1,1,0,
+reg_change_radar,Q13,1,1,1,0,reference change in item h given; change-list row says not marked pink
+reg_change_radar,Q14,1,1,1,0,c to d shown; change-list row says not marked pink
+reg_change_radar,Q15,1,1,1,0,both articles classified as cross-reference changes; Section A caveat accepted
+reg_change_radar,Q16,0,1,1,0,q to r right; misses the link to the new D6.1.1.q
+reg_change_radar,Q17,1,1,1,0,no change inferred from absence in the change list; D10.3 clauses checked unchanged
+reg_change_radar,Q19,1,1,1,0,
+reg_change_radar,Q20,1,1,1,0,
+reg_change_radar,Q21,1,1,1,0,both periods covered; both change-list rows say not marked pink
+reg_change_radar,Q22,1,1,1,0,no monetary change inferred from the full change list; existing multipliers unchanged
+reg_change_radar,Q23,1,1,1,0,summary explicitly dates the new item aa to Iss 07
