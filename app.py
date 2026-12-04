@@ -126,7 +126,7 @@ with tab_briefs:
             st.caption(f"{b.get('citation', '')} · {b.get('model', '')} · confidence: {b.get('confidence', '?')}")
             st.write(b.get("summary", ""))
             if b.get("context_articles"):
-                st.caption("Context the AI also got (unchanged articles that use or define these terms): "
+                st.caption("Context the AI also got (other articles that use or define these terms; each is labelled new, changed or unchanged in the AI prompt): "
                            + ", ".join(b["context_articles"]))
             for c in b.get("changes", []):
                 st.markdown(f"- **Old:** {c.get('old_quote') or '(none)'}  \n  **New:** {c.get('new_quote') or '(none)'}  \n  {c.get('meaning', '')}")

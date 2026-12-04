@@ -1,0 +1,119 @@
+[
+ {
+  "article": "D2.1.1",
+  "headline": "D2.1.1 cross-reference changed from Article A5.8 to A5.7 (Issue 08)",
+  "summary": "Between Issue 07 and Issue 08, the list of Article A5 obligations that each F1 Team must meet in addition to the Cost Cap changed from 'A5.1.1 and A5.8' to 'A5.1.1 and A5.7'. The rest of D2.1.1 appears identical, including items a to c and the FIA comments on d to j. The text alone does not show whether this fixes a reference or points to a different obligation, so someone should read A5.7 and A5.8 in Issue 08.",
+  "change_type": "renumbering / cross-reference",
+  "changes": [
+   {
+    "old_quote": "A5.8,",
+    "new_quote": "A5.7,",
+    "meaning": "The reference to the additional A5 obligation changes from Article A5.8 to Article A5.7."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Legal & Compliance",
+  "owner_reason": "This is a change to a regulatory cross-reference for team obligations, so it needs checking against Article A5 to confirm which obligations now apply.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The text of A5.7 and A5.8 was not provided, so it is unclear whether this is only a corrected or renumbered reference or whether it changes which obligations apply to the team.",
+   "Items d to j are shown only as FIA non-binding comments (for example 'Replaced by Article A5.7.2'). They are not rules. The FIA adds non-binding comments saying these items were replaced by Article A5 provisions, and a person should confirm those A5 provisions actually cover them. These comments are the same in both issues.",
+   "The diff found only one word change. A human should confirm nothing else changed, such as formatting or list layout lost in the text extraction."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 08, D2.1.1 (PDF p. 6)",
+  "diff_status": "changed",
+  "old_issue": "07",
+  "new_issue": "08",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "D3.1.1",
+  "headline": "Declaration cross-reference changed from Article A5.8.2 to A5.7.2",
+  "summary": "In Issue 08, the declaration that the F1 Team has complied with a requirement now points to Article A5.7.2 instead of A5.8.2. This looks like a corrected or updated cross-reference, and the rest of the article reads the same. The text provided does not show what either A5 article says, so it is unclear whether the change alters the substance of what must be declared.",
+  "change_type": "renumbering / cross-reference",
+  "changes": [
+   {
+    "old_quote": "Article A5.8.2;",
+    "new_quote": "Article A5.7.2 ;",
+    "meaning": "The compliance declaration in D3.1.1.a.ii now refers to Article A5.7.2 instead of Article A5.8.2."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Legal & Compliance",
+  "owner_reason": "The change affects a signed compliance declaration, and the cross-reference needs to be checked against Article A5.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The text of Articles A5.7.2 and A5.8.2 was not provided, so it cannot be confirmed that the new reference points to the same requirement (pure renumbering) rather than a different one.",
+   "The new text has a stray space before the semicolon (\"A5.7.2 ;\"). This is probably only a formatting artefact, but it was left as it appears in the source.",
+   "Check whether Issue 08 renumbered Article A5 (for example, a section was removed or moved), which would explain the change."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 08, D3.1.1 (PDF p. 7)",
+  "diff_status": "changed",
+  "old_issue": "07",
+  "new_issue": "08",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "From 2027 | D6.1",
+  "headline": "Item letter for Article F6 non-compliance adjustment changed from r. to q.",
+  "summary": "The only change is that the Article F6 non-compliance adjustment item in D6.1 is lettered \"q.\" in Issue 08 instead of \"r.\" in Issue 07. The wording of the adjustment is the same in both issues, including the upward adjustment of three times the total Consideration for Workforce not fully complying with Article F6 of the Operational Regulations. The text does not say why the letter changed. Any internal references to this item by letter may need checking.",
+  "change_type": "renumbering / cross-reference",
+  "changes": [
+   {
+    "old_quote": "r.",
+    "new_quote": "q.",
+    "meaning": "The item letter of the Article F6 non-compliance adjustment changed from r. to q., with no change to the rule text itself."
+   }
+  ],
+  "money_impact": "none stated",
+  "owner": "Finance (cost cap reporting)",
+  "owner_reason": "The item is an adjustment to Relevant Costs in cost cap reporting, so Finance should check any references to its letter.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The text does not say why the item was relettered. Please confirm no other D6.1 items were relettered or added or removed in Issue 08, since only this one article and one change were provided.",
+   "The extracted text ends with \"e. Inventories:\" which looks cut off or out of order after the item, and the letter \"e.\" appears to follow \"q.\"/\"r.\" in the extract. Please check the PDF pages 62-63 to confirm the item order and lettering.",
+   "The phrase \"three time\" appears in both issues (possibly a typo for \"three times\") and was not changed. Please confirm the intended wording against the PDF."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 08, From 2027 | D6.1 (PDF pp. 62-63)",
+  "context_articles": [],
+  "diff_status": "changed",
+  "old_issue": "07",
+  "new_issue": "08",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ },
+ {
+  "article": "From 2028 | D6.1",
+  "headline": "Adjustment item relettered from r. to q. in D6.1",
+  "summary": "The only change between Issue 07 and Issue 08 is that the item heading for non-compliance with Article F6 of the Operational Regulations changes from \"r.\" to \"q.\". The rest of the text is identical, including the upward adjustment of six times the total Consideration for Workforce not fully complying with Article F6. The text does not say why the item was relettered, so no change in the rule itself is evident from this diff.",
+  "change_type": "renumbering / cross-reference",
+  "changes": [
+   {
+    "old_quote": "r.",
+    "new_quote": "q.",
+    "meaning": "The item letter for the Article F6 non-compliance adjustment changes from r. to q."
+   }
+  ],
+  "money_impact": "none stated (the existing adjustment of \"six time the value of the total Consideration\" appears in both issues and is not changed by the diff)",
+  "owner": "Finance (cost cap reporting)",
+  "owner_reason": "The item is an upward adjustment to Relevant Costs in cost cap reporting, so any internal references to its letter should be checked.",
+  "confidence": "medium",
+  "needs_human_check": [
+   "The text does not say why the item was relettered. Check whether other D6.1 items were added, removed or moved in Issue 08, and whether any cross-references to item \"r.\" elsewhere now need to point to \"q.\".",
+   "The diff shows only the letter change, so the confirmation that the rest of the article is unchanged rests on the diff and a visual comparison. The text contains the phrase \"six time\", which looks like it may be a typo for \"six times\", but it is identical in both issues, so please confirm against the source."
+  ],
+  "quote_check": [],
+  "citation": "FIA 2026 F1 Regulations, Section D, Issue 08, From 2028 | D6.1 (PDF p. 64)",
+  "context_articles": [],
+  "diff_status": "changed",
+  "old_issue": "07",
+  "new_issue": "08",
+  "model": "Claude Sonnet 5.5 (via OpenRouter)",
+  "created": "2026-12-03"
+ }
+]
