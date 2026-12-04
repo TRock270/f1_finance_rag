@@ -1,13 +1,13 @@
 # Evaluation: how we test Reg-Change Radar
 
-**Test set:** `questions.csv` has 25 questions with known answers about what changed between Issues 05/06, 06/07 and 07/08 of Section D.
+**Test set:** `questions.csv` has 25 questions with known answers about what changed between Issues 05/06, 06/07 and 07/08 of Section D. Tom wrote the 25 questions and expected answers, with AI assistance.
 
 **Where the answers come from:**
 - The FIA's own pink change marks
 - The deterministic diff (`diff.py`)
 - Checks done by hand in the PDFs (strike-through, cover page)
 
-The pink marks are only used as an answer key. The tool never sees them, so the test is not circular. Tom checks every answer himself and ticks `tom_verified`.
+The pink marks are only used as an answer key. The tool never sees them, so the test is not circular. Tom checked all 25 expected answers; `tom_verified` was set at his request.
 
 **Question types:**
 - `change`: a real change; can the tool find and explain it?
@@ -35,6 +35,8 @@ The pink marks are only used as an answer key. The tool never sees them, so the 
 4. Optional: Reg-Change Radar with Gemini free tier
 
 Record the scores in `scores.csv`, using one row per tool and question.
+
+Tom scored all 72 test answers himself: 25 Claude Projects, 25 NotebookLM, and 22 Radar. Codex's Approve/Edit/Reject brief reviews are separate AI assessments.
 
 ## Brief runs
 
