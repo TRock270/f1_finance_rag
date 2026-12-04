@@ -67,6 +67,8 @@ def compare(old_issue, new_issue):
             "status": status,
             "old_page": a["page"] if a else None,
             "new_page": b["page"] if b else None,
+            "old_last_page": a["last_page"] if a else None,
+            "new_last_page": b["last_page"] if b else None,
             "old_text": a["text"] if a else "",
             "new_text": b["text"] if b else "",
             "changes": word_changes(a["text"] if a else "", b["text"] if b else ""),

@@ -169,6 +169,7 @@ def split_articles(lines):
         if current is None:
             continue
         current["lines"].append(text)
+        current["last_page"] = page_no  # long articles run over several pages
         if pink:
             current["pink_lines"].append(text)
 
@@ -176,6 +177,7 @@ def split_articles(lines):
     for art_id, a in articles.items():
         result[art_id] = {
             "page": a["page"],
+            "last_page": a.get("last_page", a["page"]),
             "text": finish_markers(" ".join(a["lines"])),
             "has_pink": bool(a["pink_lines"]),
             "pink_text": finish_markers(" ".join(a["pink_lines"])),

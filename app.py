@@ -11,12 +11,11 @@ import difflib
 import html
 import json
 import os
-from datetime import date
 from pathlib import Path
 
 import streamlit as st
 
-from brief import make_briefs
+from brief import make_briefs, page_range, today
 from llm import PROVIDERS
 
 OUT = Path(__file__).parent / "out"
@@ -33,16 +32,20 @@ def load_json(name):
 
 
 def highlight(old, new):
-    """Old vs new text with deleted words struck through in red and new words in green."""
+    """Old vs new text with deleted words struck through in red and new words in green.
+
+    The colours are see-through, so they turn dark in dark mode and light in
+    light mode, and the text stays readable in both.
+    """
     a, b = old.split(), new.split()
     parts = []
     for op, a1, a2, b1, b2 in difflib.SequenceMatcher(a=a, b=b, autojunk=False).get_opcodes():
         if op == "equal":
             parts.append(html.escape(" ".join(a[a1:a2])))
         if op in ("delete", "replace"):
-            parts.append(f"<del style='background:#fde2e2'>{html.escape(' '.join(a[a1:a2]))}</del>")
+            parts.append(f"<del style='background:rgba(239,68,68,0.35)'>{html.escape(' '.join(a[a1:a2]))}</del>")
         if op in ("insert", "replace"):
-            parts.append(f"<ins style='background:#dcf5dc;text-decoration:none'>{html.escape(' '.join(b[b1:b2]))}</ins>")
+            parts.append(f"<ins style='background:rgba(34,197,94,0.35);text-decoration:none'>{html.escape(' '.join(b[b1:b2]))}</ins>")
     return " ".join(parts)
 
 
@@ -107,7 +110,9 @@ with tab_list:
 with tab_text:
     pick = st.selectbox("Article", [a["article"] for a in arts])
     a = next(x for x in arts if x["article"] == pick)
-    st.markdown(f"**{a['status']}** · old PDF p. {a['old_page']} · new PDF p. {a['new_page']}")
+    old_pages = f"PDF {page_range(a['old_page'], a.get('old_last_page'))}" if a["old_page"] else "none"
+    new_pages = f"PDF {page_range(a['new_page'], a.get('new_last_page'))}" if a["new_page"] else "none"
+    st.markdown(f"**{a['status']}** · old: {old_pages} · new: {new_pages}")
     st.markdown(f"<div style='line-height:1.6'>{highlight(a['old_text'], a['new_text'])}</div>", unsafe_allow_html=True)
 
 with tab_briefs:
@@ -120,6 +125,9 @@ with tab_briefs:
         with st.expander(f"{b.get('article')}: {b.get('headline', '')}{flag}"):
             st.caption(f"{b.get('citation', '')} · {b.get('model', '')} · confidence: {b.get('confidence', '?')}")
             st.write(b.get("summary", ""))
+            if b.get("context_articles"):
+                st.caption("Context the AI also got (unchanged articles that use or define these terms): "
+                           + ", ".join(b["context_articles"]))
             for c in b.get("changes", []):
                 st.markdown(f"- **Old:** {c.get('old_quote') or '(none)'}  \n  **New:** {c.get('new_quote') or '(none)'}  \n  {c.get('meaning', '')}")
             st.markdown(f"**Type:** {b.get('change_type', '?')} · **Money:** {b.get('money_impact', '?')}  \n"
@@ -140,7 +148,7 @@ with tab_export:
     rejected = [k for k, v in st.session_state.get(f"decisions_{old_issue}_{new_issue}", {}).items() if v["decision"] == "Reject"]
     st.write(f"{len(done)} approved or edited · {len(rejected)} rejected")
     lines = [f"# Approved change briefs: Section D, Issue {old_issue} to Issue {new_issue}",
-             f"Reviewer: {reviewer or '(not given)'} · Date: {date.today().isoformat()}", f"_{DISCLAIMER}_", ""]
+             f"Reviewer: {reviewer or '(not given)'} · Date: {today()}", f"_{DISCLAIMER}_", ""]
     for art, v in done.items():
         b = v["brief"]
         lines += [f"## {art}: {b.get('headline', '')}", v["summary"], "",

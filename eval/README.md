@@ -35,3 +35,13 @@ The pink marks are only used as an answer key. The tool never sees them, so the 
 4. Optional: Reg-Change Radar with Gemini free tier
 
 Record the scores in `scores.csv`, using one row per tool and question.
+
+## Brief runs
+
+| Folder | What changed | Reviewed? |
+|---|---|---|
+| `runs/run1_no_color/` | First run. The model could not see colors, so it read the green 50:50 text in D6.1.1 as a rule | No |
+| `runs/run2_reviewed/` | Green text marked as `[NON-BINDING FIA COMMENT: ...]`. Tom reviewed all 20 briefs in the app on Dec 3, 2026 (evening, US Eastern): 20 approved, 0 edited, 0 rejected. The exports say Dec 4 because the cloud server used UTC; this is fixed now | Yes |
+| `../out/` (run 3) | 6 of the 20 briefs redone, all in Issue 06 to 07. **D6.1.1** is now sent whole: run 2 cut it to excerpts and missed the c.ii change. The **5 new definitions** now also get the articles that use the term (following the chain to D5.1.1.aa) and the other new definitions they use. The other 14 briefs are unchanged apart from page ranges in the citation | The 6 redone briefs still need review |
+
+See `low_confidence_check.md` for a check of every low-confidence flag in run 2.
