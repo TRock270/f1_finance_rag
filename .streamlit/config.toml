@@ -1,0 +1,72 @@
+# Look of the web app. Colors, fonts and corners only; nothing here changes what the app does.
+# Fonts are served from static/fonts (SIL Open Font License, see the OFL files there).
+
+[server]
+enableStaticServing = true
+
+[theme]
+font = "IBM Plex Sans, sans-serif"
+headingFont = "Barlow Condensed, sans-serif"
+codeFont = "IBM Plex Mono, monospace"
+headingFontWeights = 600
+headingFontSizes = ["3rem", "2.25rem", "1.75rem"]
+baseRadius = "2px"
+buttonRadius = "2px"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/IBMPlexSans.ttf"
+weight = "100 700"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/IBMPlexSans-Italic.ttf"
+weight = "100 700"
+style = "italic"
+
+[[theme.fontFaces]]
+family = "IBM Plex Mono"
+url = "app/static/fonts/IBMPlexMono-Regular.ttf"
+weight = "400"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Barlow Condensed"
+url = "app/static/fonts/BarlowCondensed-SemiBold.ttf"
+weight = "600"
+style = "normal"
+
+[theme.sidebar]
+headingFontWeights = 600
+headingFontSizes = ["1.6rem"]
+
+# Light: cool grey, graphite text, dark amber accent.
+[theme.light]
+primaryColor = "#8A5000"
+backgroundColor = "#F3F4F5"
+secondaryBackgroundColor = "#E6E8EA"
+textColor = "#17191C"
+borderColor = "#C9CDD2"
+linkColor = "#8A5000"
+dataframeHeaderBackgroundColor = "#E6E8EA"
+
+[theme.light.sidebar]
+backgroundColor = "#E6E8EA"
+secondaryBackgroundColor = "#DADDE0"
+
+# Dark: graphite, off-white text, amber accent.
+[theme.dark]
+primaryColor = "#E8A317"
+backgroundColor = "#141619"
+secondaryBackgroundColor = "#1E2125"
+textColor = "#E6E4DF"
+borderColor = "#2E3238"
+linkColor = "#E8A317"
+dataframeHeaderBackgroundColor = "#1E2125"
+
+[theme.dark.sidebar]
+backgroundColor = "#0F1113"
+secondaryBackgroundColor = "#1A1D20"

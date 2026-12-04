@@ -22,8 +22,15 @@ OUT = Path(__file__).parent / "out"
 PAIRS = {"Issue 06 → Issue 07 (25 Jun 2026)": ("06", "07"),
          "Issue 07 → Issue 08 (1 Oct 2026)": ("07", "08")}
 DISCLAIMER = "Unofficial student project, not affiliated with Williams, the FIA or Formula 1."
+# Look only (colors and fonts are in .streamlit/config.toml). Hides Streamlit's top line and Deploy button.
+STYLE = """<style>
+[data-testid="stDecoration"], .stAppDeployButton, footer {display: none;}
+.stApp {font-variant-numeric: tabular-nums;}
+[data-testid="stSidebar"] [data-testid="stSelectbox"] input {font-size: 0.875rem; font-stretch: 85%;}
+</style>"""
 
 st.set_page_config(page_title="Reg-Change Radar", layout="wide")
+st.html(STYLE)
 
 
 def load_json(name):
@@ -43,9 +50,9 @@ def highlight(old, new):
         if op == "equal":
             parts.append(html.escape(" ".join(a[a1:a2])))
         if op in ("delete", "replace"):
-            parts.append(f"<del style='background:rgba(239,68,68,0.35)'>{html.escape(' '.join(a[a1:a2]))}</del>")
+            parts.append(f"<del style='background:rgba(220,55,50,0.40)'>{html.escape(' '.join(a[a1:a2]))}</del>")
         if op in ("insert", "replace"):
-            parts.append(f"<ins style='background:rgba(34,197,94,0.35);text-decoration:none'>{html.escape(' '.join(b[b1:b2]))}</ins>")
+            parts.append(f"<ins style='background:rgba(40,165,85,0.38);text-decoration:none'>{html.escape(' '.join(b[b1:b2]))}</ins>")
     return " ".join(parts)
 
 
